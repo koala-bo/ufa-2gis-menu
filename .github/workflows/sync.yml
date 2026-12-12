@@ -21,11 +21,17 @@ jobs:
         run: python3 sync_feed.py
       - name: Publish changes
         run: |
-          if git diff --quiet -- file.xml; then
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add file.xml
-          git commit -m "Update Ufa menu"
+          if git diff --quiet -- file.xml; then
+            # Keep scheduled runs active when the upstream menu stays unchanged.
+            last_commit=$(git log -1 --format=%ct)
+            if (( $(date +%s) - last_commit < 30 * 24 * 60 * 60 )); then
+              exit 0
+            fi
+            git commit --allow-empty -m "Verify the Ufa menu source"
+          else
+            git add file.xml
+            git commit -m "Update Ufa menu"
+          fi
           git push
