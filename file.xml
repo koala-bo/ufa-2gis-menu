@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-17 14:18">
+<yml_catalog date="2026-12-17 21:35">
   <shop>
     <name>koala</name>
     <company>koala</company>
@@ -19,7 +19,7 @@
     <offers>
       <offer id="8">
         <name>Овощная с сыром 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, сладкий</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, сладкий перец, шампиньоны, к</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/aa4e1db6-f6c7-4070-bd90-0b9173e43f3d</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -28,7 +28,7 @@
       </offer>
       <offer id="9">
         <name>Фермерская 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, бекон, кукуруза, ка</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6d1ccac1-869b-4ce3-a739-10953d53b9dd</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -37,7 +37,7 @@
       </offer>
       <offer id="10">
         <name>Четыре Сыра 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/102266a1-8cf1-42aa-85ed-19fb294b4036</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -46,7 +46,7 @@
       </offer>
       <offer id="11">
         <name>Крейзи пепперони 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, невероя</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, невероятно много острых колб</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6979bf0e-6aed-40bd-b044-1da52c0d8cf1</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -55,7 +55,7 @@
       </offer>
       <offer id="12">
         <name>Курица терияки 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, шампиньоны, соус те</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/701ceeb1-22b2-4337-9682-1ff9584d61ab</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -64,7 +64,7 @@
       </offer>
       <offer id="13">
         <name>Грибная с Трюфельным маслом 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, шампиньоны, крем из шампи</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/60f6931f-ad9a-47dd-a8fb-300dcbe911fa</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -73,7 +73,7 @@
       </offer>
       <offer id="14">
         <name>Сырная с беконом и грибами 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола, бекон, шампин</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/5ef2a6fe-ef2c-4cae-9360-5dc3eb6f6ea8</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -82,7 +82,7 @@
       </offer>
       <offer id="15">
         <name>Болоньезе 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, пармезан, соус </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/ab956724-b7a8-401b-93b1-5df74988c8b3</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -91,7 +91,7 @@
       </offer>
       <offer id="16">
         <name>Карбонара 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, бекон, белый перец.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/545e1b2f-14ac-4990-8947-6efa2d27da8c</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -100,7 +100,7 @@
       </offer>
       <offer id="17">
         <name>Маргарита 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, орегано</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, орегано.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6638dfaf-25b4-465c-804d-728198c644ee</url>
         <price>550.00</price>
         <currencyId>RUB</currencyId>
@@ -109,7 +109,7 @@
       </offer>
       <offer id="18">
         <name>Цезарь 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, пармезан, салат айс</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/67dfb940-e8e7-4818-a996-7a0107616441</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -118,7 +118,7 @@
       </offer>
       <offer id="19">
         <name>Чизбургер 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, красный лук, бе</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/cb3d6805-0c7e-44c9-b4eb-7bc8887102aa</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -127,7 +127,7 @@
       </offer>
       <offer id="20">
         <name>Пепперони 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/8590664a-6491-41aa-98ad-80c85881d0f9</url>
         <price>530.00</price>
         <currencyId>RUB</currencyId>
@@ -145,7 +145,7 @@
       </offer>
       <offer id="22">
         <name>КреветкоМания 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, коктейл</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, коктейльные креветки, томаты</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/42012126-6a2f-4f95-8251-898af9a8f8cb</url>
         <price>930.00</price>
         <currencyId>RUB</currencyId>
@@ -154,7 +154,7 @@
       </offer>
       <offer id="23">
         <name>Курица Ранч 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, куриная</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, куриная грудка, сладкий пере</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/0b809bf5-38ad-441d-b61f-8e146257ba25</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -163,7 +163,7 @@
       </offer>
       <offer id="24">
         <name>Много Мяса 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла,  колбас</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, колбаски пепперони, бекон, ф</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/b1a499c0-7ca0-4608-9de9-9ae9fb87ba57</url>
         <price>700.00</price>
         <currencyId>RUB</currencyId>
@@ -172,7 +172,7 @@
       </offer>
       <offer id="25">
         <name>Диабло 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, с</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/353fac1f-a1cf-4518-8886-9d97fe9d7fb5</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -181,7 +181,7 @@
       </offer>
       <offer id="26">
         <name>Мясная 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, ф</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6b11ca11-c7ab-4382-bf9a-b8a467b8d42e</url>
         <price>605.00</price>
         <currencyId>RUB</currencyId>
@@ -190,7 +190,7 @@
       </offer>
       <offer id="27">
         <name>Гавайская 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, фермерская ветчина,</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/0c651dd7-cb29-4628-a8f8-c820abe12479</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -199,7 +199,7 @@
       </offer>
       <offer id="28">
         <name>МореМания 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, слабосо</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, слабосолёная сёмга, коктейль</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/dae4aaef-024a-45d6-a9f9-c986c273c433</url>
         <price>930.00</price>
         <currencyId>RUB</currencyId>
@@ -208,7 +208,7 @@
       </offer>
       <offer id="29">
         <name>Гамбургер 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, бекон, соус 100</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/795caafa-16f3-4d0f-9546-d4399cc42d0b</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -217,7 +217,7 @@
       </offer>
       <offer id="30">
         <name>Барбекю 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/22e2e9a3-102d-4c7c-b578-dc0156fb74c4</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
@@ -226,7 +226,7 @@
       </offer>
       <offer id="31">
         <name>Баварская 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6764c936-25ff-4bbf-be6c-e006c22c20c9</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -235,7 +235,7 @@
       </offer>
       <offer id="32">
         <name>Пицца Груша блю чиз 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, груша, сыр Гор</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, груша, горгонзола, грецкий орех, пю</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/ba245581-f3e3-4ed2-850c-e250e32a5e43</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -244,7 +244,7 @@
       </offer>
       <offer id="33">
         <name>Цыпленок и Песто 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, куриная</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, куриная грудка, шампиньоны, </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/87ad653c-bc87-43d3-9478-e3245b251264</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -253,7 +253,7 @@
       </offer>
       <offer id="34">
         <name>Сливочная с тунцом 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, тунец, маслины</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, тунец, маслины, красный лук, каперс</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/62ea017f-b0f2-4cf1-92f0-e60a66fd59c1</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -262,7 +262,7 @@
       </offer>
       <offer id="35">
         <name>Охотничья 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/64fd313f-5382-4180-af87-eb32e4adc67a</url>
         <price>640.00</price>
         <currencyId>RUB</currencyId>
@@ -271,7 +271,7 @@
       </offer>
       <offer id="36">
         <name>Ветчина и грибы 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, фермерс</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, фермерская ветчина, шампиньо</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/46dca6a1-6ebe-47a7-a09d-ecfe69b2ca71</url>
         <price>530.00</price>
         <currencyId>RUB</currencyId>
@@ -280,7 +280,7 @@
       </offer>
       <offer id="37">
         <name>СемгаМания 25 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, слабосо</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, слабосолёная сёмга, кунжут, </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/2b0584a4-581a-4573-9ff6-fdfa3ab4a505</url>
         <price>930.00</price>
         <currencyId>RUB</currencyId>
@@ -289,7 +289,7 @@
       </offer>
       <offer id="38">
         <name>Пицца Груша блю чиз 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, груша, сыр Гор</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, груша, горгонзола, грецкий орех, пю</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/5e9f8733-a86d-44f2-b44c-031d4684c083</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -298,7 +298,7 @@
       </offer>
       <offer id="39">
         <name>Пепперони 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/d3bb57d5-64e4-4e92-8ded-07ed8fd57d1d</url>
         <price>690.00</price>
         <currencyId>RUB</currencyId>
@@ -307,7 +307,7 @@
       </offer>
       <offer id="40">
         <name>Карбонара 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, бекон, белый перец.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/f08db1dc-1ea5-49b9-b0f4-12043b8002f9</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -316,7 +316,7 @@
       </offer>
       <offer id="41">
         <name>Гамбургер 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, бекон, соус 100</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/bf9f0340-adcd-4068-8317-22c94026607a</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -325,7 +325,7 @@
       </offer>
       <offer id="42">
         <name>Курица терияки 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, шампиньоны, соус те</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/79f17a24-ffd6-44f4-ad1f-298a113e2265</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -343,7 +343,7 @@
       </offer>
       <offer id="44">
         <name>Охотничья 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/2609eeee-c529-4149-8d3c-3287f7d3001a</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -352,7 +352,7 @@
       </offer>
       <offer id="45">
         <name>Четыре сыра 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/21551118-18c7-4504-ae98-36b9032e1651</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -361,7 +361,7 @@
       </offer>
       <offer id="46">
         <name>КреветкоМания 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, коктейл</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, коктейльные креветки, томаты</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/6fd70d9b-b88c-4a38-b4d9-5354c8311463</url>
         <price>1070.00</price>
         <currencyId>RUB</currencyId>
@@ -370,7 +370,7 @@
       </offer>
       <offer id="47">
         <name>Сырная с беконом и грибами 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола, бекон, шампин</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/a9024fd8-318d-446a-9587-548c64416773</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -379,7 +379,7 @@
       </offer>
       <offer id="48">
         <name>Овощная с сыром 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, сладкий</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, сладкий перец, шампиньоны, к</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/947608ad-6ce3-4507-beb7-56c6b979dd25</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -388,7 +388,7 @@
       </offer>
       <offer id="49">
         <name>Мясная 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, ф</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/74337c46-f66a-4208-bf4d-5e16bb4b87f6</url>
         <price>745.00</price>
         <currencyId>RUB</currencyId>
@@ -397,7 +397,7 @@
       </offer>
       <offer id="50">
         <name>Ветчина и грибы 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, фермерс</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, фермерская ветчина, шампиньо</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/80b22493-cfb5-4968-b9b1-5ec83de08f8b</url>
         <price>690.00</price>
         <currencyId>RUB</currencyId>
@@ -406,7 +406,7 @@
       </offer>
       <offer id="51">
         <name>Крейзи пепперони 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, невероя</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, невероятно много острых колб</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/a5fcf331-1022-4b24-8da5-63fa5f9ddad5</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -415,7 +415,7 @@
       </offer>
       <offer id="52">
         <name>Цыпленок и Песто 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, куриная</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, куриная грудка, шампиньоны, </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/8a180514-27ce-4e85-a530-6bdf993df42f</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -424,7 +424,7 @@
       </offer>
       <offer id="53">
         <name>Цезарь 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, пармезан, салат айс</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/4ba3dda3-4159-4b2f-aa4a-700c69076b29</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -433,7 +433,7 @@
       </offer>
       <offer id="54">
         <name>Грибная с Трюфельным маслом 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, шампиньоны, крем из шампи</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/50115d57-b667-4aa3-98d5-74ae116afd7a</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -442,7 +442,7 @@
       </offer>
       <offer id="55">
         <name>Много Мяса 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла,  колбас</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, колбаски пепперони, бекон, ф</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/e03db8e1-98f2-4f57-a9fc-7e3d2b5c7243</url>
         <price>835.00</price>
         <currencyId>RUB</currencyId>
@@ -451,7 +451,7 @@
       </offer>
       <offer id="56">
         <name>СемгаМания 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, слабосо</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, слабосолёная сёмга, кунжут, </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/13a4c32c-2bea-4bb4-9adc-8b5e4e8435d2</url>
         <price>1070.00</price>
         <currencyId>RUB</currencyId>
@@ -460,7 +460,7 @@
       </offer>
       <offer id="57">
         <name>Курица Ранч 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, куриная</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, куриная грудка, сладкий пере</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/21eac78a-14b6-4642-be64-a81e15e82898</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -469,7 +469,7 @@
       </offer>
       <offer id="58">
         <name>МореМания 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, слабосо</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, слабосолёная сёмга, коктейль</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/4db5bed9-e848-452d-847a-ae8c4f53e43a</url>
         <price>1079.00</price>
         <currencyId>RUB</currencyId>
@@ -478,7 +478,7 @@
       </offer>
       <offer id="59">
         <name>Гавайская 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, фермерская ветчина,</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/5b8b4e8b-5eef-47f9-9e3a-c65fe44e2d1f</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -487,7 +487,7 @@
       </offer>
       <offer id="60">
         <name>Диабло 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, с</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/e9e8982f-5e99-48e0-90dc-cb1d7db78b9e</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -496,7 +496,7 @@
       </offer>
       <offer id="61">
         <name>Сливочная с тунцом 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, тунец, маслины</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, тунец, маслины, красный лук, каперс</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/e882b3b8-a054-418e-8f5b-ce3f8de07215</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -505,7 +505,7 @@
       </offer>
       <offer id="62">
         <name>Болоньезе 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, пармезан, соус </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/fc034bfd-5b0c-4117-b876-d0a8168246ee</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -514,7 +514,7 @@
       </offer>
       <offer id="63">
         <name>Фермерская 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, бекон, кукуруза, ка</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/f76e2cd5-55bf-4541-a68a-e634d0f9f9ce</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -523,7 +523,7 @@
       </offer>
       <offer id="64">
         <name>Барбекю 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/e38dacf6-78b5-424a-9dd2-e7c862bc7503</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
@@ -532,7 +532,7 @@
       </offer>
       <offer id="65">
         <name>Чизбургер 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, красный лук, бе</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/c74637b4-2ce9-495d-8b0d-f02eb54a5afe</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -541,7 +541,7 @@
       </offer>
       <offer id="66">
         <name>Маргарита 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, орегано</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, орегано.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/24cae590-32de-41fe-a9a6-f3aaf68a8591</url>
         <price>660.00</price>
         <currencyId>RUB</currencyId>
@@ -550,7 +550,7 @@
       </offer>
       <offer id="67">
         <name>Баварская 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9a27bd76-81e8-408f-8339-bb4183d3f787/product/4194a7a9-cc14-4eb7-89e8-f6c16e01ec46</url>
         <price>770.00</price>
         <currencyId>RUB</currencyId>
@@ -559,7 +559,7 @@
       </offer>
       <offer id="68">
         <name>Болоньезе 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, пармезан, соус </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/b0a2287d-5b65-46a0-8094-007d40b40b42</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -568,7 +568,7 @@
       </offer>
       <offer id="69">
         <name>Маргарита 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, орегано</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, орегано.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/3579aa7f-e121-499c-b981-033bfdfebf1f</url>
         <price>780.00</price>
         <currencyId>RUB</currencyId>
@@ -577,7 +577,7 @@
       </offer>
       <offer id="70">
         <name>КреветкоМания 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, коктейл</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, коктейльные креветки, томаты</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/3302840e-0379-45b6-9d62-0ccc728402ed</url>
         <price>1255.00</price>
         <currencyId>RUB</currencyId>
@@ -586,7 +586,7 @@
       </offer>
       <offer id="71">
         <name>Мясная 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, ф</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/fe22d23d-f0a8-4c3b-990f-18ed60e5b017</url>
         <price>835.00</price>
         <currencyId>RUB</currencyId>
@@ -595,7 +595,7 @@
       </offer>
       <offer id="72">
         <name>Диабло 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, с</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/3ecb9559-6328-4b0d-bb04-195a7ef9ad57</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -604,7 +604,7 @@
       </offer>
       <offer id="73">
         <name>Цыпленок и Песто 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, куриная</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, куриная грудка, шампиньоны, </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/5d9a7d19-7c5a-4730-aabb-1d8efd174693</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -613,7 +613,7 @@
       </offer>
       <offer id="74">
         <name>Крейзи пепперони 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, невероя</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, невероятно много острых колб</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/07fcdf8c-22d8-41b3-8e00-297bc91e27db</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -631,7 +631,7 @@
       </offer>
       <offer id="76">
         <name>Пицца Овощная с сыром 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, сладкий</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, сладкий перец, шампиньоны, к</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/d3ab16b8-f959-4352-b4dd-2e192685c6f1</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -640,7 +640,7 @@
       </offer>
       <offer id="77">
         <name>Карбонара 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, бекон, белый перец.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/d38ace34-88d6-4de9-91f9-39749f6b6ce6</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -649,7 +649,7 @@
       </offer>
       <offer id="78">
         <name>Фермерская 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, бекон, кукуруза, ка</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/28d3700d-2587-4f89-a94b-3c8619ee1d94</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -658,7 +658,7 @@
       </offer>
       <offer id="79">
         <name>Сырная с беконом и грибами 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола, бекон, шампин</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/a4b767c7-21ed-4745-bfa7-41b0b90378f1</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -667,7 +667,7 @@
       </offer>
       <offer id="80">
         <name>Пицца Пепперони 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/e6f8525e-3338-4e93-9dff-436b0db67ea9</url>
         <price>830.00</price>
         <currencyId>RUB</currencyId>
@@ -676,7 +676,7 @@
       </offer>
       <offer id="81">
         <name>Барбекю 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/79873cc4-315e-43c8-b2b2-4ac742e41233</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -685,7 +685,7 @@
       </offer>
       <offer id="82">
         <name>Четыре сыра 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/b1a74e8c-944d-4ca7-9eeb-54fe9b6f4c3f</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -694,7 +694,7 @@
       </offer>
       <offer id="83">
         <name>Пицца Груша блю чиз 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, груша, сыр Гор</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, груша, горгонзола, грецкий орех, пю</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/348ff397-27ef-4aa9-9b3d-55324b2c3f96</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -703,7 +703,7 @@
       </offer>
       <offer id="84">
         <name>МореМания 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, слабосо</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, слабосолёная сёмга, коктейль</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/1285978f-3578-41ee-afe9-71481db5d248</url>
         <price>1255.00</price>
         <currencyId>RUB</currencyId>
@@ -712,7 +712,7 @@
       </offer>
       <offer id="85">
         <name>Ветчина и грибы 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, фермерс</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, фермерская ветчина, шампиньо</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/c68ed2c5-afd9-4ee6-ac2b-7e97d8112d52</url>
         <price>830.00</price>
         <currencyId>RUB</currencyId>
@@ -721,7 +721,7 @@
       </offer>
       <offer id="86">
         <name>Курица терияки 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, шампиньоны, соус те</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/d2379851-028f-4c22-a5e7-828c6d0e7e45</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -730,7 +730,7 @@
       </offer>
       <offer id="87">
         <name>Чизбургер 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, красный лук, бе</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/aa13f6b7-737c-425f-a36d-92ff7c6113b8</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -739,7 +739,7 @@
       </offer>
       <offer id="88">
         <name>Гамбургер 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, мясной </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, мясной соус, бекон, соус 100</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/6761b65d-3fe7-42b0-9903-9d39e11128fb</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -748,7 +748,7 @@
       </offer>
       <offer id="89">
         <name>Пицца Охотничья 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/42125a35-0c0d-4dd3-97b3-abe87a63fff2</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -757,7 +757,7 @@
       </offer>
       <offer id="90">
         <name>СемгаМания 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, слабосо</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, слабосолёная сёмга, кунжут, </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/f2f5daeb-23ee-40e4-9219-ba596b1b858f</url>
         <price>1255.00</price>
         <currencyId>RUB</currencyId>
@@ -766,7 +766,7 @@
       </offer>
       <offer id="91">
         <name>Сливочная с тунцом 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, тунец, маслины</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, тунец, маслины, красный лук, каперс</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/bbe7fe78-48b2-4de9-a816-bd39adc7cdd2</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -775,7 +775,7 @@
       </offer>
       <offer id="92">
         <name>Цезарь 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, пармезан, салат айс</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/5803cee3-d882-4cf2-a734-bee53dd31f77</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -784,7 +784,7 @@
       </offer>
       <offer id="93">
         <name>Гавайская 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, куриная грудка</description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, фермерская ветчина,</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/c9462925-ddcd-4aec-9d5b-c45ef149e1f3</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -793,7 +793,7 @@
       </offer>
       <offer id="94">
         <name>Курица Ранч 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, куриная</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, куриная грудка, сладкий пере</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/2aed0291-3f70-4a46-b120-ca0fe714b85f</url>
         <price>875.00</price>
         <currencyId>RUB</currencyId>
@@ -802,7 +802,7 @@
       </offer>
       <offer id="95">
         <name>Много Мяса 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла,  колбас</description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, колбаски пепперони, бекон, ф</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/14c8ccd5-de46-48c0-8721-d6d895489202</url>
         <price>930.00</price>
         <currencyId>RUB</currencyId>
@@ -811,7 +811,7 @@
       </offer>
       <offer id="96">
         <name>Баварская 33 см XL</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/e4250a5d-b4ce-473a-bdd0-de983d05cfee</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
@@ -820,25 +820,25 @@
       </offer>
       <offer id="97">
         <name>Грибная с Трюфельным маслом 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, сыр Моцарелла, сыр Пармезан, </description>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, шампиньоны, крем из шампи</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/29b55099-273f-4010-9210-d6c821b10707/product/4a45d5ea-0f3b-40f0-8036-ff2852e2e767</url>
         <price>895.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e170516b-3562-09bd-7980-7ede276a8f55.png</picture>
       </offer>
-      <offer id="109">
+      <offer id="115">
         <name>ЧЕТЫРЕ СЕЗОНА 33 см XL</name>
-        <description>Идеальное сочетание четырех вкусов в одной пицце: пикантная Пепперони, нежная Чет</description>
+        <description>Четыре вкуса в одной пицце: «Пепперони», «Четыре сыра», «Ветчина и грибы» и «Кури</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/ebd0b9b4-cb83-4006-863e-c0a1963079e7/product/5ba4a30c-e098-46c3-ad20-77ba4a8391ef</url>
         <price>837.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/555a14ac-b119-4ad3-79b0-3b717284ee1a.png</picture>
       </offer>
-      <offer id="110">
+      <offer id="116">
         <name>1 КГ СЧАСТЬЯ</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, много сыра Моцарелла, </description>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, фермерская ветчина, куриная </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/ebd0b9b4-cb83-4006-863e-c0a1963079e7/product/4c792135-7800-4dba-8b2e-814f7d7ab4a5</url>
         <price>1300.00</price>
         <currencyId>RUB</currencyId>
@@ -846,6 +846,14 @@
         <picture>https://img-api.yumapos.ru/image/original/0906c533-4af5-4f34-5e18-f48d1c509bb1.png</picture>
       </offer>
       <offer id="103">
+        <name>Пицца Банан-шоколад 33 см</name>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/ae4f7d71-b1d5-41c9-8c03-05576fb88c34</url>
+        <price>890.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/57b6b18b-ceaf-167c-24e7-90e5d75f943d.png</picture>
+      </offer>
+      <offer id="104">
         <name>Пицца Нутелла Клюква 33 см XL</name>
         <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, клюкв</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/886db4f2-a63f-44a7-b033-18afba35ee0d</url>
@@ -854,16 +862,16 @@
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/41846fd4-ad86-90d1-02cb-a0d32fea4d69.png</picture>
       </offer>
-      <offer id="104">
+      <offer id="105">
         <name>Пицца Нутелла M&amp;M's 33 см XL</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, M&amp;M's</description>
+        <description>Сливочная основа, нежный крем-сыр, драже M&amp;M’s и ореховая паста Нутелла.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/b65ee5a6-a6c9-401f-b69e-33cc2c9eb16c</url>
         <price>857.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e5d54729-b946-c684-e324-5bbabcf82fd6.png</picture>
       </offer>
-      <offer id="105">
+      <offer id="106">
         <name>Пицца Нутелла Клюква 25 см</name>
         <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, клюкв</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/bbbb74b9-30a9-495a-98c5-3b6b2a9570fb</url>
@@ -872,16 +880,16 @@
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/41846fd4-ad86-90d1-02cb-a0d32fea4d69.png</picture>
       </offer>
-      <offer id="106">
+      <offer id="107">
         <name>Пицца Нутелла M&amp;M's 30 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, M&amp;M's</description>
+        <description>Сливочная основа, нежный крем-сыр, драже M&amp;M’s и ореховая паста Нутелла.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/6365fa50-949e-4f3d-a1b8-4203ab9a378a</url>
         <price>755.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e5d54729-b946-c684-e324-5bbabcf82fd6.png</picture>
       </offer>
-      <offer id="107">
+      <offer id="108">
         <name>Пицца Нутелла Клюква 30 см</name>
         <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, клюкв</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/b2401ed5-4d9f-44cf-8ddb-45aad3fffb22</url>
@@ -890,18 +898,58 @@
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/41846fd4-ad86-90d1-02cb-a0d32fea4d69.png</picture>
       </offer>
-      <offer id="108">
+      <offer id="109">
+        <name>Пицца Ананас-карамель 33 см</name>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/77653eb0-592e-4180-a4a6-82d481d66727</url>
+        <price>890.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/b36df183-3fd6-7471-8b86-8886ea92cc4b.png</picture>
+      </offer>
+      <offer id="110">
+        <name>Пицца Банан-шоколад 25 см</name>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/5795cb7c-b0a4-4b02-8813-ad5b0001f7dc</url>
+        <price>590.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/57b6b18b-ceaf-167c-24e7-90e5d75f943d.png</picture>
+      </offer>
+      <offer id="111">
+        <name>Пицца Банан-шоколад 30 см</name>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/bb9e8fac-7c55-4438-86f8-b9509305cd7a</url>
+        <price>760.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/57b6b18b-ceaf-167c-24e7-90e5d75f943d.png</picture>
+      </offer>
+      <offer id="112">
         <name>Пицца Нутелла M&amp;M's 25 см</name>
-        <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, M&amp;M's</description>
+        <description>Сливочная основа, нежный крем-сыр, драже M&amp;M’s и ореховая паста Нутелла.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/339fec8a-a43e-4ba9-98d1-bdc7272855b3</url>
         <price>595.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e5d54729-b946-c684-e324-5bbabcf82fd6.png</picture>
       </offer>
+      <offer id="113">
+        <name>Пицца Ананас-карамель 25 см</name>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/59e943f8-4d04-4335-aa88-c7284d8e9234</url>
+        <price>590.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/b36df183-3fd6-7471-8b86-8886ea92cc4b.png</picture>
+      </offer>
+      <offer id="114">
+        <name>Пицца Ананас-карамель 30 см</name>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/838b70a5-38ea-4e5a-b11a-ef77e4f292b4</url>
+        <price>760.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/b36df183-3fd6-7471-8b86-8886ea92cc4b.png</picture>
+      </offer>
       <offer id="98">
         <name>Римская фирменная</name>
-        <description>Римское тесто с фирменным томатным соусом, ветчиной, колбасками Пепперони, беконо</description>
+        <description>Римское тесто, фирменный томатный соус, ветчина, колбаски пепперони, бекон, масли</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9c5b7922-02f1-4f6d-8f0e-5d84f40721be/product/757072fc-0c7f-4142-b58c-2f907dad83b0</url>
         <price>725.00</price>
         <currencyId>RUB</currencyId>
@@ -910,7 +958,7 @@
       </offer>
       <offer id="99">
         <name>Римская 4 сыра</name>
-        <description>Римское тесто с фирменным сливочным соусом и четырьмя видами сыров (нежный крем-с</description>
+        <description>Римское тесто, фирменный сливочный соус, крем-сыр, моцарелла, пармезан, горгонзол</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9c5b7922-02f1-4f6d-8f0e-5d84f40721be/product/fa65ce95-237d-4a90-9f9e-3443e9063745</url>
         <price>725.00</price>
         <currencyId>RUB</currencyId>
@@ -919,7 +967,7 @@
       </offer>
       <offer id="100">
         <name>Римская с креветками</name>
-        <description>Римское тесто с фирменным томатным соусом, коктейльными креветками, салатом Рукко</description>
+        <description>Римское тесто, фирменный томатный соус, коктейльные креветки, рукола, томаты черр</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9c5b7922-02f1-4f6d-8f0e-5d84f40721be/product/79098ace-edd7-4b3a-b257-42857a27b767</url>
         <price>780.00</price>
         <currencyId>RUB</currencyId>
@@ -928,7 +976,7 @@
       </offer>
       <offer id="101">
         <name>Римская маргарита</name>
-        <description>Римское тесто с фирменным томатным соусом и тянущимся сыром Моцарелла, орегано.</description>
+        <description>Римское тесто, фирменный томатный соус, моцарелла, орегано.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9c5b7922-02f1-4f6d-8f0e-5d84f40721be/product/9ebca74f-be7b-4d91-a9a5-6e538654df5b</url>
         <price>690.00</price>
         <currencyId>RUB</currencyId>
@@ -937,25 +985,25 @@
       </offer>
       <offer id="102">
         <name>Римская мясная</name>
-        <description>Римское тесто с фирменным томатным соусом, ветчиной, колбасками Пепперони, беконо</description>
+        <description>Римское тесто, фирменный томатный соус, ветчина, колбаски пепперони, бекон, моцар</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/9c5b7922-02f1-4f6d-8f0e-5d84f40721be/product/19f64e74-0c67-4052-8b4f-84a4ae0c6421</url>
         <price>725.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>6</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/24f3747b-be9a-7fad-8fa0-66b584d70e88.png</picture>
       </offer>
-      <offer id="111">
+      <offer id="117">
         <name>Мишка маргарита 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, орегано</description>
+        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, моцарелла, орегано.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/05a9b7dc-d004-4490-e9f1-0b20b31b974b/product/3be09254-63af-481e-9b93-b592879a7d7d</url>
         <price>660.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>7</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/d60075e4-a929-c03d-7095-e4a4b0f9eac3.png</picture>
       </offer>
-      <offer id="112">
+      <offer id="118">
         <name>Мишка пепперони 30 см</name>
-        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, сыр Моцарелла, острые </description>
+        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, моцарелла, острые колб</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/05a9b7dc-d004-4490-e9f1-0b20b31b974b/product/5bc722f7-4582-498d-98cc-c2a2dc74c1c3</url>
         <price>690.00</price>
         <currencyId>RUB</currencyId>
