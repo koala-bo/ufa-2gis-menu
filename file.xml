@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-17 21:35">
+<yml_catalog date="2026-12-18 12:55">
   <shop>
     <name>koala</name>
     <company>koala</company>
@@ -827,7 +827,7 @@
         <categoryId>3</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e170516b-3562-09bd-7980-7ede276a8f55.png</picture>
       </offer>
-      <offer id="115">
+      <offer id="109">
         <name>ЧЕТЫРЕ СЕЗОНА 33 см XL</name>
         <description>Четыре вкуса в одной пицце: «Пепперони», «Четыре сыра», «Ветчина и грибы» и «Кури</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/ebd0b9b4-cb83-4006-863e-c0a1963079e7/product/5ba4a30c-e098-46c3-ad20-77ba4a8391ef</url>
@@ -836,7 +836,7 @@
         <categoryId>4</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/555a14ac-b119-4ad3-79b0-3b717284ee1a.png</picture>
       </offer>
-      <offer id="116">
+      <offer id="110">
         <name>1 КГ СЧАСТЬЯ</name>
         <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, фермерская ветчина, куриная </description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/ebd0b9b4-cb83-4006-863e-c0a1963079e7/product/4c792135-7800-4dba-8b2e-814f7d7ab4a5</url>
@@ -863,15 +863,6 @@
         <picture>https://img-api.yumapos.ru/image/original/41846fd4-ad86-90d1-02cb-a0d32fea4d69.png</picture>
       </offer>
       <offer id="105">
-        <name>Пицца Нутелла M&amp;M's 33 см XL</name>
-        <description>Сливочная основа, нежный крем-сыр, драже M&amp;M’s и ореховая паста Нутелла.</description>
-        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/b65ee5a6-a6c9-401f-b69e-33cc2c9eb16c</url>
-        <price>857.00</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/e5d54729-b946-c684-e324-5bbabcf82fd6.png</picture>
-      </offer>
-      <offer id="106">
         <name>Пицца Нутелла Клюква 25 см</name>
         <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, клюкв</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/bbbb74b9-30a9-495a-98c5-3b6b2a9570fb</url>
@@ -880,7 +871,7 @@
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/41846fd4-ad86-90d1-02cb-a0d32fea4d69.png</picture>
       </offer>
-      <offer id="107">
+      <offer id="106">
         <name>Пицца Нутелла M&amp;M's 30 см</name>
         <description>Сливочная основа, нежный крем-сыр, драже M&amp;M’s и ореховая паста Нутелла.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/6365fa50-949e-4f3d-a1b8-4203ab9a378a</url>
@@ -889,7 +880,7 @@
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e5d54729-b946-c684-e324-5bbabcf82fd6.png</picture>
       </offer>
-      <offer id="108">
+      <offer id="107">
         <name>Пицца Нутелла Клюква 30 см</name>
         <description>Фирменное тесто, сливочная основа, нежный крем-сыр, ореховая паста Нутелла, клюкв</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/b2401ed5-4d9f-44cf-8ddb-45aad3fffb22</url>
@@ -898,31 +889,7 @@
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/41846fd4-ad86-90d1-02cb-a0d32fea4d69.png</picture>
       </offer>
-      <offer id="109">
-        <name>Пицца Ананас-карамель 33 см</name>
-        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/77653eb0-592e-4180-a4a6-82d481d66727</url>
-        <price>890.00</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/b36df183-3fd6-7471-8b86-8886ea92cc4b.png</picture>
-      </offer>
-      <offer id="110">
-        <name>Пицца Банан-шоколад 25 см</name>
-        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/5795cb7c-b0a4-4b02-8813-ad5b0001f7dc</url>
-        <price>590.00</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/57b6b18b-ceaf-167c-24e7-90e5d75f943d.png</picture>
-      </offer>
-      <offer id="111">
-        <name>Пицца Банан-шоколад 30 см</name>
-        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/bb9e8fac-7c55-4438-86f8-b9509305cd7a</url>
-        <price>760.00</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/57b6b18b-ceaf-167c-24e7-90e5d75f943d.png</picture>
-      </offer>
-      <offer id="112">
+      <offer id="108">
         <name>Пицца Нутелла M&amp;M's 25 см</name>
         <description>Сливочная основа, нежный крем-сыр, драже M&amp;M’s и ореховая паста Нутелла.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/339fec8a-a43e-4ba9-98d1-bdc7272855b3</url>
@@ -930,22 +897,6 @@
         <currencyId>RUB</currencyId>
         <categoryId>5</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/e5d54729-b946-c684-e324-5bbabcf82fd6.png</picture>
-      </offer>
-      <offer id="113">
-        <name>Пицца Ананас-карамель 25 см</name>
-        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/59e943f8-4d04-4335-aa88-c7284d8e9234</url>
-        <price>590.00</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/b36df183-3fd6-7471-8b86-8886ea92cc4b.png</picture>
-      </offer>
-      <offer id="114">
-        <name>Пицца Ананас-карамель 30 см</name>
-        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/65a3d30c-17fb-4288-9667-92a2fdac4a7a/product/838b70a5-38ea-4e5a-b11a-ef77e4f292b4</url>
-        <price>760.00</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/b36df183-3fd6-7471-8b86-8886ea92cc4b.png</picture>
       </offer>
       <offer id="98">
         <name>Римская фирменная</name>
@@ -992,7 +943,7 @@
         <categoryId>6</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/24f3747b-be9a-7fad-8fa0-66b584d70e88.png</picture>
       </offer>
-      <offer id="117">
+      <offer id="111">
         <name>Мишка маргарита 30 см</name>
         <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, моцарелла, орегано.</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/05a9b7dc-d004-4490-e9f1-0b20b31b974b/product/3be09254-63af-481e-9b93-b592879a7d7d</url>
@@ -1001,7 +952,7 @@
         <categoryId>7</categoryId>
         <picture>https://img-api.yumapos.ru/image/original/d60075e4-a929-c03d-7095-e4a4b0f9eac3.png</picture>
       </offer>
-      <offer id="118">
+      <offer id="112">
         <name>Мишка пепперони 30 см</name>
         <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, моцарелла, острые колб</description>
         <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/05a9b7dc-d004-4490-e9f1-0b20b31b974b/product/5bc722f7-4582-498d-98cc-c2a2dc74c1c3</url>
