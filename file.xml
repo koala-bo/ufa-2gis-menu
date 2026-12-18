@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-18 12:55">
+<yml_catalog date="2026-12-18 18:05">
   <shop>
     <name>koala</name>
     <company>koala</company>
@@ -69,7 +69,7 @@
         <price>640.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/e170516b-3562-09bd-7980-7ede276a8f55.png</picture>
+        <picture>https://img-api.yumapos.ru/image/original/e4c59b31-70aa-98eb-3142-932842806500.png</picture>
       </offer>
       <offer id="14">
         <name>Сырная с беконом и грибами 25 см</name>
@@ -438,7 +438,7 @@
         <price>770.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/e170516b-3562-09bd-7980-7ede276a8f55.png</picture>
+        <picture>https://img-api.yumapos.ru/image/original/e4c59b31-70aa-98eb-3142-932842806500.png</picture>
       </offer>
       <offer id="55">
         <name>Много Мяса 30 см</name>
@@ -825,7 +825,7 @@
         <price>895.00</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <picture>https://img-api.yumapos.ru/image/original/e170516b-3562-09bd-7980-7ede276a8f55.png</picture>
+        <picture>https://img-api.yumapos.ru/image/original/e4c59b31-70aa-98eb-3142-932842806500.png</picture>
       </offer>
       <offer id="109">
         <name>ЧЕТЫРЕ СЕЗОНА 33 см XL</name>
