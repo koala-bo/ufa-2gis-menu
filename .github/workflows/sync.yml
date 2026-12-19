@@ -19,11 +19,18 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - name: Fetch and sort the Yuma feed
         run: python3 sync_feed.py
+      - name: Fetch and sort the common short menu
+        if: ${{ !cancelled() }}
+        run: python3 sync_feed.py short-all
+      - name: Fetch and sort the Ufa short menu
+        if: ${{ !cancelled() }}
+        run: python3 sync_feed.py short-ufa
       - name: Publish changes
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- file.xml; then
+          if git diff --quiet -- file.xml menu-all.xml menu-ufa.xml; then
             # Keep scheduled runs active when the upstream menu stays unchanged.
             last_commit=$(git log -1 --format=%ct)
             if (( $(date +%s) - last_commit < 30 * 24 * 60 * 60 )); then
@@ -31,7 +38,7 @@ jobs:
             fi
             git commit --allow-empty -m "Verify the Ufa menu source"
           else
-            git add file.xml
-            git commit -m "Update Ufa menu"
+            git add file.xml menu-all.xml menu-ufa.xml
+            git commit -m "Update sorted Yuma menus"
           fi
           git push

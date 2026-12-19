@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-19 02:16">
+  <shop>
+    <name>koala</name>
+    <company>koala</company>
+    <url>https://www.koalapizza.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">ПИЦЦА 25 см</category>
+    <category id="2">САЛАТЫ</category>
+      <category id="3">ЧЕБУРЕЛЛИ СТАНДАРТНЫЕ</category>
+      <category id="4">ЧЕБУРЕЛЛИ БИГ</category>
+      </categories>
+    <offers>
+      <offer id="5">
+        <name>Четыре Сыра 25 см</name>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, пармезан, горгонзола.</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/102266a1-8cf1-42aa-85ed-19fb294b4036</url>
+        <price>595.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/91dbb7e3-2ea5-a0fa-9b6b-19751f8cf241.png</picture>
+      </offer>
+      <offer id="6">
+        <name>Крейзи пепперони 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, невероятно много острых колб</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6979bf0e-6aed-40bd-b044-1da52c0d8cf1</url>
+        <price>595.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/18dfb179-e6f2-eb14-81a0-36d894f3dac0.png</picture>
+      </offer>
+      <offer id="7">
+        <name>Маргарита 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, орегано.</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6638dfaf-25b4-465c-804d-728198c644ee</url>
+        <price>550.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/acada803-6913-9c86-9c26-43613c427953.png</picture>
+      </offer>
+      <offer id="8">
+        <name>Цезарь 25 см</name>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, куриная грудка, пармезан, салат айс</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/67dfb940-e8e7-4818-a996-7a0107616441</url>
+        <price>595.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/d23babdc-aada-8c59-a1ca-e90aecd32e3a.png</picture>
+      </offer>
+      <offer id="9">
+        <name>Пепперони 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони.</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/8590664a-6491-41aa-98ad-80c85881d0f9</url>
+        <price>530.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/a6b4f7bf-2add-2b12-6471-d19dd714afc0.png</picture>
+      </offer>
+      <offer id="10">
+        <name>Много Мяса 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, колбаски пепперони, бекон, ф</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/b1a499c0-7ca0-4608-9de9-9ae9fb87ba57</url>
+        <price>700.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/7cf4a325-4e21-65f4-92b0-6df67826fe99.png</picture>
+      </offer>
+      <offer id="11">
+        <name>Мясная 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, ф</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/6b11ca11-c7ab-4382-bf9a-b8a467b8d42e</url>
+        <price>605.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/310582ba-bcc1-4d29-7693-e0f4f1c50fe7.png</picture>
+      </offer>
+      <offer id="12">
+        <name>Барбекю 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, острые колбаски пепперони, б</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/22e2e9a3-102d-4c7c-b578-dc0156fb74c4</url>
+        <price>595.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/d70aee6b-bf2e-b633-acbd-a3926e77d5c5.png</picture>
+      </offer>
+      <offer id="13">
+        <name>Пицца Груша блю чиз 25 см</name>
+        <description>Сливочная основа, нежный крем-сыр, моцарелла, груша, горгонзола, грецкий орех, пю</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/ba245581-f3e3-4ed2-850c-e250e32a5e43</url>
+        <price>640.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/96762fbc-8b80-65fa-b2c0-481cb0baa12f.png</picture>
+      </offer>
+      <offer id="14">
+        <name>Ветчина и грибы 25 см</name>
+        <description>Фирменный томатный соус, нежный крем-сыр, моцарелла, фермерская ветчина, шампиньо</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3e777be3-d04e-4672-a2fd-8c25227ea746/product/46dca6a1-6ebe-47a7-a09d-ecfe69b2ca71</url>
+        <price>530.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/7082a072-b9a9-234c-18ed-2fd15bcb709f.png</picture>
+      </offer>
+      <offer id="15">
+        <name>Салат с Грушей</name>
+        <description>Салат айсберг, рукола, томаты черри, груша, горгонзола, грецкий орех, пюре из гру</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/949a2016-9da0-4e91-ad9b-6854a95e0a18/product/7e6f9bed-1c9f-4df3-9365-4ec1e6731fd6</url>
+        <price>335.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/30fe803f-f037-0ae3-082b-42c0ef8af40d.png</picture>
+      </offer>
+      <offer id="16">
+        <name>Салат Цезарь</name>
+        <description>Салат айсберг, томаты черри, куриная грудка, пармезан, соус цезарь, фирменные сух</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/949a2016-9da0-4e91-ad9b-6854a95e0a18/product/eb284605-9a68-4ab1-9ead-876c3fd6016d</url>
+        <price>325.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/68d5beff-9207-6fb2-b4c9-8a273a5c31e6.png</picture>
+      </offer>
+      <offer id="17">
+        <name>Салат Азиатский</name>
+        <description>Салат айсберг, рукола, болгарский перец, томаты черри, коктейльные креветки, кури</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/949a2016-9da0-4e91-ad9b-6854a95e0a18/product/9d5fdfe5-9eed-40fc-a706-a6be688798a6</url>
+        <price>445.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/35e71f80-a366-4aa0-8402-7f178bc1b07e.png</picture>
+      </offer>
+      <offer id="18">
+        <name>Салат с Тунцом</name>
+        <description>Салат айсберг, томаты черри, рукола, маслины, болгарский перец, тунец, соус ранч,</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/949a2016-9da0-4e91-ad9b-6854a95e0a18/product/e0773652-eb8e-4c86-bd35-d8784d95a3e7</url>
+        <price>370.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/d7c30c3b-c225-18ed-6bdb-fb70463bc4d8.png</picture>
+      </offer>
+      <offer id="19">
+        <name>Салат Овощной</name>
+        <description>Салат айсберг, болгарский перец, томаты черри, рукола, оливковое масло.</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/949a2016-9da0-4e91-ad9b-6854a95e0a18/product/7bf081a8-66c2-46ca-80ec-e0fb1fab9277</url>
+        <price>335.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/affb118f-4c8a-e285-8aa5-b3b2c429208a.png</picture>
+      </offer>
+      <offer id="20">
+        <name>Чебурелли БИГ Сыр Курица</name>
+        <description>Фирменное тесто, нежный крем-сыр, моцарелла, сливки, куриная грудка, пармезан.</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3dce2791-23ce-4412-abd7-284cc1d43d36/product/f8b168f9-1f2c-43b4-8a0d-1bb070410ac9</url>
+        <price>549.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/1378ad24-f6c6-dfa2-be17-4b25e0d99ae9.png</picture>
+      </offer>
+      <offer id="21">
+        <name>Чебурелли БИГ Итальяно</name>
+        <description>Фирменное тесто, фирменный томатный соус, нежный крем-сыр, моцарелла, куриная гру</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3dce2791-23ce-4412-abd7-284cc1d43d36/product/fdad0936-12e2-4311-a936-795e993f2db5</url>
+        <price>549.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/c4dd4a6a-9ee2-5c3a-fc5e-8b77f17260c0.png</picture>
+      </offer>
+      <offer id="22">
+        <name>Чебурелли БИГ Сыр Бекон Грибы</name>
+        <description>Фирменное тесто, нежный крем-сыр, моцарелла, сливки, бекон, шампиньоны, пармезан.</description>
+        <url>https://www.koalapizza.ru/d40aebe4-f5f2-4c65-da64-8d26811ea545/shop/category/3dce2791-23ce-4412-abd7-284cc1d43d36/product/2c9d6665-f08a-4a1f-a1ca-f532b6624465</url>
+        <price>549.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://img-api.yumapos.ru/image/original/c17557cf-1f80-73c3-b95d-a5a96c9b3506.png</picture>
+      </offer>
+    </offers>
+    <collections />
+  </shop>
+</yml_catalog>
